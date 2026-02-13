@@ -1,0 +1,57 @@
+.third-color {
+  color: rgb(124, 45, 18);
+}
+.fs-12 {
+  font-size: 0.75rem;
+}
+.fs-14 {
+  font-size: 0.875rem;
+}
+.fs-18 {
+  font-size: 1.125rem;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.text-main-color {
+  color: rgb(234, 88, 12);
+}
+.p-32 {
+  padding: 2rem;
+}
+.p-12 {
+  padding: 0.75rem;
+}
+.mb-32 {
+  margin-bottom: 2rem;
+}
+.mb-12 {
+  margin-bottom: 0.75rem;
+}
+.px-12 {
+  padding-inline: 0.75rem;
+}
+.py-12 {
+  padding-block: 0.75rem;
+}
+.px-20 {
+  padding-inline: 1.25rem;
+}
+.px-32 {
+  padding-inline: 2rem;
+}
+.py-20 {
+  padding-block: 1.25rem;
+}
+.py-96 {
+  padding-block: 6rem;
+}
+.icon-size-64 {
+  width: 64px;
+  height: 64px;
+}
+.text-liner {
+  background: linear-gradient(45deg, rgb(233, 87, 12) 20%, rgb(125, 45, 18));
+  background-clip: text;
+  color: transparent;
+}

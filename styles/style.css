@@ -1,0 +1,1002 @@
+body {
+  font-family: Inter, sans-serif;
+  --main-color: rgb(234, 88, 12);
+  --second-main-color: rgb(195, 65, 12);
+  --third-main-color: rgb(124, 45, 18);
+}
+
+/* ------------hero section---------------- */
+.hero-section {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 248, 240),
+    white 30%,
+    rgb(255, 248, 240)
+  );
+}
+/* -----------first side---------------- */
+.badge {
+  font-size: calc(1rem - 2px);
+  font-weight: 500;
+  line-height: calc(1rem + 4px);
+  background-color: rgb(252, 234, 219);
+  color: var(--main-color);
+}
+/* <... heading....> */
+.hero-section .heading {
+  font-size: 3.75rem;
+  font-weight: 900;
+  line-height: 4.7rem;
+}
+.hero-section .heading :first-child {
+  background: linear-gradient(
+    45deg,
+    rgb(125, 45, 18),
+    rgb(233, 87, 12),
+    rgb(233, 87, 12) 70%,
+    rgb(125, 45, 18)
+  );
+  background-clip: text;
+  color: transparent;
+}
+.hero-section .heading :nth-child(2) {
+  color: rgb(125, 45, 18);
+}
+.hero-section .heading :last-child {
+  background: linear-gradient(45deg, rgb(250, 145, 59), rgb(235, 90, 14));
+  background-clip: text;
+  color: transparent;
+}
+/* <..... buttons......> */
+.hero-section .buttons {
+  margin-bottom: 2rem;
+}
+.hero-section .buttons button {
+  padding: 1rem 2.5rem;
+  font-size: calc(1rem + 2px);
+  font-weight: 600;
+  line-height: calc(2rem - 4px);
+}
+.hero-section .buttons button:first-child {
+  background-image: linear-gradient(
+    90deg,
+    var(--main-color),
+    var(--main-color) 60%,
+    var(--second-main-color)
+  );
+  transition: all 0.3s;
+}
+.hero-section .buttons button:first-child:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px -5px var(--main-color);
+}
+
+.hero-section .buttons button:last-child:hover {
+  transition: all 0.3s;
+}
+.hero-section .buttons button:last-child:hover {
+  color: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+/* <....stats....> */
+.hero-section .stats {
+  padding-top: 2rem;
+}
+.hero-section .stats span {
+  font-size: calc(2rem - 2px);
+  line-height: 0;
+  color: var(--main-color);
+}
+/* ----------------second side-------------------------- */
+.hero-section .second-side .image {
+  padding: 2rem;
+}
+.after {
+  transform: rotate(3deg);
+  background-color: rgb(249, 219, 202);
+}
+.hero-section .second-side .top {
+  width: 6rem;
+  height: 6rem;
+  top: -25px;
+  right: -25px;
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 140, 56),
+    rgb(236, 93, 18)
+  );
+}
+.hero-section .second-side .bottom {
+  width: 5rem;
+  height: 5rem;
+  bottom: -25px;
+  left: -25px;
+  background-image: linear-gradient(135deg, rgb(197, 67, 12), rgb(232, 87, 12));
+}
+/* <!-- -----------------section-head-start--------------- --> */
+.section-head {
+  margin-bottom: 4.375rem;
+}
+.section-head .title {
+  font-weight: 900;
+}
+.section-head .title .highlight {
+  background: linear-gradient(45deg, rgb(233, 87, 12) 20%, rgb(125, 45, 18));
+  background-clip: text;
+  color: transparent;
+}
+.section-head .description {
+  max-width: 768px;
+}
+/* <!-- -----------------section-head-start--------------- --> */
+/* <!-- -----------------degital-solution-section-start--------------- --> */
+.degital-solution .card-type {
+  padding: calc(2rem - 5px);
+  transition: all 0.3s;
+}
+/* -----------hover-on-card------------ */
+.degital-solution .card-type:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 5px 15px -5px rgba(0, 123, 255, 0.2);
+}
+.degital-solution .card-type:hover .icon {
+  transform: scale(1.1);
+}
+.degital-solution .card-type:hover .learn-more i {
+  transform: translateX(5px) !important;
+}
+/* -------------------------------- */
+.learn-more i {
+  transition: 0.3s;
+}
+/* ---------- cards-icons-bg-------------------------- */
+.degital-solution .card-type .icon {
+  width: 64px;
+  height: 64px;
+  background-image: linear-gradient(135deg, rgb(232, 87, 12), rgb(197, 67, 12));
+  transition: all 0.3s;
+}
+.degital-solution .two .icon {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 140, 56),
+    rgb(236, 93, 18)
+  );
+}
+.degital-solution .three .icon {
+  background-image: linear-gradient(
+    135deg,
+    rgb(197, 67, 12),
+    rgb(249, 140, 56)
+  );
+}
+.degital-solution .four .icon {
+  background-image: linear-gradient(
+    135deg,
+    rgb(232, 87, 12),
+    rgb(197, 67, 12),
+    rgb(249, 140, 56)
+  );
+}
+.degital-solution .five .icon {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 140, 56),
+    rgb(197, 67, 12)
+  );
+}
+.degital-solution .six .icon {
+  background-image: linear-gradient(135deg, rgb(197, 67, 12), rgb(232, 87, 12));
+}
+/* <!-- -----------------degital-solution-section-end--------------- --> */
+
+/* <!-- -----------------technologies-solution-section-start--------------- --> */
+
+/* ------nav & tabs--------- */
+/* ----------nav-hover & active------- */
+.nav button {
+  padding-inline: 2rem !important;
+}
+.nav button:hover {
+  color: rgb(234, 88, 12) !important;
+}
+.nav button:hover span {
+  color: rgb(234, 88, 12) !important;
+}
+.nav-underline .nav-link.active span {
+  color: #ff7a00 !important;
+}
+.nav-underline .nav-link.active {
+  border-color: #ff7a00 !important;
+}
+/* ----------------------- */
+/* --------------nav tabs------------- */
+/* ---------frontend tab----------- */
+.tab-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.5);
+}
+.tab-card {
+  transition: all 0.3s;
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+.tab-card .icon {
+  width: 64px;
+  height: 64px;
+  background-color: rgb(43, 127, 255);
+}
+.tab-card span {
+  color: rgb(25, 60, 184);
+  font-weight: 500;
+  background-color: rgb(0, 0, 0, 0.03);
+  margin-top: 0.5rem;
+}
+/* -----two-------- */
+#frontend .two .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 250, 251),
+    rgb(243, 244, 246)
+  );
+}
+#frontend .two .icon {
+  background-color: black;
+}
+#frontend .two .tools-used span {
+  color: rgb(50, 66, 81);
+}
+/* ------------- */
+/* -----three-------- */
+#frontend .three .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(240, 253, 244),
+    rgb(221, 252, 231)
+  );
+}
+#frontend .three .icon {
+  background-color: rgb(0, 201, 81);
+}
+#frontend .three .tools-used span {
+  color: rgb(22, 109, 48);
+}
+/* ------------- */
+/* -----four-------- */
+#frontend .four .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 247, 236),
+    rgb(255, 238, 214)
+  );
+}
+#frontend .four .icon {
+  background-color: rgb(255, 105, 0);
+}
+#frontend .four .tools-used span {
+  color: rgb(174, 57, 27);
+}
+/* ------------- */
+/* -----five-------- */
+#frontend .five .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(235, 254, 255),
+    rgb(207, 250, 254)
+  );
+}
+#frontend .five .icon {
+  background-color: rgb(0, 184, 219);
+}
+#frontend .five .tools-used span {
+  color: rgb(0, 112, 159);
+}
+/* ------------- */
+/* -----six-------- */
+#frontend .six .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 244, 255),
+    rgb(243, 232, 255)
+  );
+}
+#frontend .six .icon {
+  background-color: rgb(173, 70, 255);
+}
+#frontend .six .tools-used span {
+  color: rgb(118, 41, 181);
+}
+/* ------------- */
+/* ---------backend tab----------- */
+
+#backend .one .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(240, 253, 244),
+    rgb(221, 252, 231)
+  );
+}
+#backend .one .icon {
+  background-color: rgb(0, 201, 81);
+}
+#backend .one .tools-used span {
+  color: rgb(22, 109, 48);
+}
+/* -----two-------- */
+#backend .two .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+#backend .two .icon {
+  background-color: rgb(43, 127, 255);
+}
+#backend .two span {
+  color: rgb(25, 60, 184);
+}
+/* ------------- */
+/* -----three-------- */
+#backend .three .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 242, 242),
+    rgb(255, 226, 226)
+  );
+}
+#backend .three .icon {
+  background-color: rgb(231, 0, 11);
+}
+#backend .three .tools-used span {
+  color: rgb(184, 7, 18);
+}
+/* ------------- */
+/* -----four-------- */
+#backend .four .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 244, 255),
+    rgb(243, 232, 255)
+  );
+}
+#backend .four .icon {
+  background-color: rgb(173, 70, 255);
+}
+#backend .four .tools-used span {
+  color: rgb(118, 41, 181);
+}
+/* ------------- */
+/* -----five-------- */
+#backend .five .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(237, 241, 255),
+    rgb(224, 232, 255)
+  );
+}
+#backend .five .icon {
+  background-color: rgb(79, 57, 246);
+}
+#backend .five .tools-used span {
+  color: rgb(60, 57, 177);
+}
+/* ------------- */
+/* -----six-------- */
+#backend .six .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(238, 253, 249),
+    rgb(204, 251, 241)
+  );
+}
+#backend .six .icon {
+  background-color: rgb(0, 150, 137);
+}
+#backend .six .tools-used span {
+  color: rgb(39, 147, 168);
+}
+/* ------------- */
+/* ---------------------------- */
+/* ---------mobile tab----------- */
+
+#mobile .one .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+#mobile .one .icon {
+  background-color: rgb(43, 127, 255);
+}
+#mobile .one span {
+  color: rgb(25, 60, 184);
+}
+/* -----two-------- */
+#mobile .two .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(235, 254, 255),
+    rgb(207, 250, 254)
+  );
+}
+#mobile .two .icon {
+  background-color: rgb(0, 184, 219);
+}
+#mobile .two .tools-used span {
+  color: rgb(0, 112, 159);
+}
+/* ------------- */
+/* -----three-------- */
+#mobile .three .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 250, 251),
+    rgb(243, 244, 246)
+  );
+}
+#mobile .three .icon {
+  background-color: rgb(54, 65, 83);
+}
+#mobile .three .tools-used span {
+  color: rgb(30, 41, 57);
+}
+/* ------------- */
+/* -----four-------- */
+#mobile .four .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(240, 253, 244),
+    rgb(221, 252, 231)
+  );
+}
+#mobile .four .icon {
+  background-color: rgb(0, 201, 81);
+}
+#mobile .four .tools-used span {
+  color: rgb(22, 109, 48);
+}
+/* ------------- */
+/* -----five-------- */
+#mobile .five .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 244, 255),
+    rgb(243, 232, 255)
+  );
+}
+#mobile .five .icon {
+  background-color: rgb(173, 70, 255);
+}
+#mobile .five .tools-used span {
+  color: rgb(118, 41, 181);
+}
+/* ------------- */
+/* -----six-------- */
+#mobile .six .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 247, 236),
+    rgb(255, 238, 214)
+  );
+}
+#mobile .six .icon {
+  background-color: rgb(255, 105, 0);
+}
+#mobile .six .tools-used span {
+  color: rgb(174, 57, 27);
+}
+/* ------------- */
+/* ---------cloud tab----------- */
+
+#cloud .one .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 247, 236),
+    rgb(255, 238, 214)
+  );
+}
+#cloud .one .icon {
+  background-color: rgb(255, 105, 0);
+}
+#cloud .one .tools-used span {
+  color: rgb(174, 57, 27);
+}
+/* -----two-------- */
+#cloud .two .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+#cloud .two .icon {
+  background-color: rgb(43, 127, 255);
+}
+#cloud .two span {
+  color: rgb(25, 60, 184);
+}
+/* ------------- */
+/* -----three-------- */
+#cloud .three .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 242, 242),
+    rgb(255, 226, 226)
+  );
+}
+#cloud .three .icon {
+  background-color: rgb(231, 0, 11);
+}
+#cloud .three .tools-used span {
+  color: rgb(184, 7, 18);
+}
+/* ------------- */
+/* -----four-------- */
+#cloud .four .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+#cloud .four .icon {
+  background-color: rgb(43, 127, 255);
+}
+#cloud .four span {
+  color: rgb(25, 60, 184);
+}
+/* ------------- */
+/* -----five-------- */
+#cloud .five .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 244, 255),
+    rgb(243, 232, 255)
+  );
+}
+#cloud .five .icon {
+  background-color: rgb(173, 70, 255);
+}
+#cloud .five .tools-used span {
+  color: rgb(118, 41, 181);
+}
+/* ------------- */
+/* -----six-------- */
+#cloud .six .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 250, 251),
+    rgb(243, 244, 246)
+  );
+}
+#cloud .six .icon {
+  background-color: rgb(54, 65, 83);
+}
+#cloud .six .tools-used span {
+  color: rgb(30, 41, 57);
+}
+/* ------------- */
+/* ---------------------------- */
+.tab-pane {
+  animation: fadeUp 1s ease forwards;
+}
+/* ---------database tab----------- */
+
+#database .one .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(239, 246, 255),
+    rgb(220, 235, 254)
+  );
+}
+#database .one .icon {
+  background-color: rgb(20, 71, 230);
+}
+#database .one span {
+  color: rgb(25, 60, 184);
+}
+/* -----two-------- */
+#database .two .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(240, 253, 244),
+    rgb(221, 252, 231)
+  );
+}
+#database .two .icon {
+  background-color: rgb(0, 201, 81);
+}
+#database .two .tools-used span {
+  color: rgb(22, 109, 48);
+}
+/* ------------- */
+/* -----three-------- */
+#database .three .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(255, 242, 242),
+    rgb(255, 226, 226)
+  );
+}
+#database .three .icon {
+  background-color: rgb(231, 0, 11);
+}
+#database .three .tools-used span {
+  color: rgb(184, 7, 18);
+}
+/* ------------- */
+/* -----four-------- */
+#database .four .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(254, 252, 230),
+    rgb(254, 249, 195)
+  );
+}
+#database .four .icon {
+  background-color: rgb(208, 135, 0);
+}
+#database .four span {
+  color: rgb(167, 75, 0);
+}
+/* ------------- */
+/* -----five-------- */
+#database .five .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 244, 255),
+    rgb(243, 232, 255)
+  );
+}
+#database .five .icon {
+  background-color: rgb(173, 70, 255);
+}
+#database .five .tools-used span {
+  color: rgb(118, 41, 181);
+}
+/* ------------- */
+/* -----six-------- */
+#database .six .tab-card {
+  background-image: linear-gradient(
+    135deg,
+    rgb(237, 241, 255),
+    rgb(224, 232, 255)
+  );
+}
+#database .six .icon {
+  background-color: rgb(79, 57, 246);
+}
+#database .six .tools-used span {
+  color: rgb(60, 57, 177);
+}
+/* ------------- */
+/* ---------------------------- */
+.tab-pane {
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ---------------- */
+
+/* ------------------ */
+/* <!-- -----------------technologies-solution-section-end--------------- --> */
+/* <!-- -----------------Customer-opinions-section-start--------------- --> */
+.Customer-opinions {
+  background-image: linear-gradient(
+    135deg,
+    rgb(249, 250, 251),
+    rgb(255, 247, 237)
+  );
+}
+.client-card .head .icon {
+  background-color: rgb(250, 233, 223);
+  color: var(--main-color);
+  transition: all 0.3s;
+}
+.client-card:hover .icon {
+  transform: scale(1.1);
+}
+.client-card .head .badge .icon {
+  width: 16px;
+  height: 16px;
+  background-color: var(--main-color);
+  font-size: 6px;
+}
+.client-card .line {
+  width: 100%;
+  height: 1px;
+  background-image: linear-gradient(90deg, white, rgb(231, 233, 237), white);
+}
+.avatar-wrapper {
+  width: 5rem;
+  height: 5rem;
+  padding: 2px;
+  border: 1px solid var(--main-color) !important;
+}
+.verified-badge {
+  width: 1.75rem;
+  height: 1.75rem;
+  background-image: linear-gradient(135deg, rgb(223, 81, 12), rgb(203, 70, 12));
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: -5px;
+  right: -5px;
+  border: 2px solid #fff;
+}
+/* --------------  */
+/* --------------carousel----------------- */
+.Customer-opinions .carousel {
+  width: 79%;
+}
+#carouselExampleIndicators .carousel-indicators {
+  bottom: -60px;
+}
+#carouselExampleIndicators .carousel-indicators [data-bs-target] {
+  padding-inline: 4px;
+  padding-block: 4px;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background-color: rgb(209, 213, 220);
+  transition: all 0.3s ease;
+  margin: 0 4px;
+}
+#carouselExampleIndicators .carousel-indicators [data-bs-target]:hover {
+  padding-inline: 20px;
+  padding-block: 4px;
+  border-radius: 20px;
+  background-color: rgb(242, 179, 155);
+}
+#carouselExampleIndicators .carousel-indicators .active {
+  background-color: var(--main-color);
+}
+/* ----------------------- */
+/* <!-- -----------------Customer-opinions-section-end--------------- --> */
+/* <!-- -----------------faq-section-start--------------- --> */
+.accordion-button::after {
+  display: none;
+}
+.accordion-item {
+  border-radius: 15px !important;
+  border: 1px solid rgb(221, 221, 221) !important;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.accordion-button {
+  background-color: rgb(255, 255, 255);
+  transition: all 0.3s ease;
+  box-shadow: none !important;
+}
+.accordion-button:not(.collapsed) {
+  background-color: rgb(255, 255, 255);
+}
+.accordion-button:hover {
+  background-color: rgb(249, 250, 251);
+}
+.accordion-item:hover {
+  border-color: #ff9e6f !important;
+}
+/* ------------ */
+.arrow-icon {
+  font-size: 15px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgb(245, 232, 227);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+  color: var(--main-color);
+}
+
+.accordion-button:not(.collapsed) .arrow-icon {
+  transform: rotate(180deg);
+}
+/* <!-- -----------------faq-section-end--------------- --> */
+/* <!-- -----------------contact-section-start--------------- --> */
+.contact {
+  background-image: linear-gradient(
+    135deg,
+    rgb(253, 239, 232),
+    transparent 20%,
+    rgb(253, 239, 232)
+  );
+}
+
+.contact .section-head .title .highlight {
+  background: linear-gradient(
+    45deg,
+    rgb(233, 87, 12) 20%,
+    rgb(195, 67, 13),
+    rgb(249, 144, 59) 70%
+  );
+  background-clip: text;
+  color: transparent;
+}
+/* <!-- -----------------contact-section-end--------------- --> */
+
+/* form */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--main-color) !important;
+  border-width: 3px;
+  box-shadow: var(--main-color) !important;
+}
+.form-check-input:checked {
+  border-color: var(--main-color) !important;
+  box-shadow: none !important;
+  background-color: var(--main-color);
+}
+.form-check-input {
+  width: 1.5rem;
+  height: 1.5rem;
+  box-shadow: none !important;
+  border-color: gray;
+}
+.form-control:focus,
+.form-select:focus {
+  background-color: transparent !important;
+}
+/* radio buttons */
+.budget-card {
+  cursor: pointer;
+}
+.budget-card .card-content {
+  border: 2px solid #ddd;
+  transition: 0.3s ease;
+}
+.budget-card input:checked + .card-content {
+  border-color: #ff6a00;
+  background: #fff4ec;
+}
+.budget-card input:checked + .card-content .price {
+  color: #ff6a00 !important;
+}
+.budget-card:hover .card-content {
+  border-color: rgb(209, 213, 220) !important;
+}
+/* form-button */
+form .form-button {
+  background-image: linear-gradient(
+    90deg,
+    rgb(233, 87, 12),
+    rgb(194, 65, 12),
+    rgb(250, 144, 59)
+  );
+  transition: all 0.3s;
+}
+form .form-button:hover {
+  transform: translateY(-5px);
+}
+form .form-button i {
+  transition: all 0.3s;
+}
+form .form-button:hover i {
+  transform: translateX(3px);
+}
+.modal-button {
+  border: 2px solid;
+}
+/* ------------- */
+/* end part */
+.contact .end-part {
+  background-color: rgb(193, 70, 12);
+}
+.feature .icon {
+  width: 3rem;
+  height: 3rem;
+}
+/* --------------------------------------------foooooooooooooooter----------------------------------------- */
+footer .head .icon {
+  width: 40px;
+  height: 40px;
+  background-image: linear-gradient(135deg, rgb(226, 84, 12), rgb(200, 68, 12));
+}
+.button-icon {
+  background-color: rgb(233, 236, 239);
+  border-radius: 6px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(73, 80, 87);
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+.button-icon:hover {
+  background-color: var(--main-color);
+  color: white;
+}
+/* ------------------------------------ */
+/* ----------------------------navbar------------------------- */
+/* services */
+
+.services-item {
+  transition: all 0.3s;
+}
+.services-item .head {
+  transition: all 0.3s;
+}
+.services-item .icon {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(250, 230, 220);
+  transition: all 0.3s;
+}
+.services-item:hover {
+  cursor: pointer;
+  background-color: rgb(252, 246, 243);
+}
+.services-item:hover .head {
+  color: var(--main-color);
+}
+.services-item:hover .icon {
+  transform: scale(1.1);
+}
+.right-content {
+  margin-top: -10%;
+  background-color: rgb(252, 246, 243);
+}
+.navbar a:hover {
+  color: var(--main-color) !important;
+}
+.navbar .nav-item button:hover {
+  color: var(--main-color) !important;
+}
+.navbar .nav-end button {
+  background-image: linear-gradient(90deg, rgb(233, 87, 12), rgb(195, 66, 12));
+  transition: all 0.3s;
+}
+.navbar .nav-end button:hover {
+  box-shadow: 0 5px 15px -5px var(--main-color);
+}
+.navbar .navbar-brand .head {
+  background: linear-gradient(45deg, rgb(233, 87, 12) 20%, rgb(195, 67, 13));
+  background-clip: text;
+  color: transparent;
+}
+.navbar .navbar-brand .icon {
+  width: 40px;
+  height: 40px;
+  background-image: linear-gradient(135deg, rgb(226, 84, 12), rgb(200, 68, 12));
+}
+/* scroll-spy */
+.navbar .nav-link {
+  position: relative;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%; /* تبدأ من 0 علشان تعمل أنيميشن لو عاوز */
+  height: 2px;
+  background-color: var(--main-color);
+  left: 0;
+  bottom: -2px; /* عشان تبقى تحت النص */
+  transition: 0.3s;
+}
+.navbar .nav-link.active {
+  color: var(--main-color) !important;
+}
+.navbar .nav-link.active::after {
+  width: 100%;
+}
